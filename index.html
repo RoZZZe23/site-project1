@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-container">
+        <!-- Шапка сайта -->
+        <header>
+            <div class="logo">
+                <svg width="24" height="36" viewBox="0 0 38 57" fill="none">
+                    <path d="M19 28.5C19 23.2533 23.2533 19 28.5 19C33.7467 19 38 23.2533 38 28.5C38 33.7467 33.7467 38 28.5 38C23.2533 38 19 33.7467 19 28.5Z" fill="#1E1E1E"/>
+                    <path d="M0 47.5C0 42.2533 4.25329 38 9.5 38H19V47.5C19 52.7467 14.7467 57 9.5 57C4.25329 57 0 52.7467 0 47.5Z" fill="#1E1E1E"/>
+                    <path d="M19 0V19H28.5C33.7467 19 38 14.7467 38 9.5C38 4.25329 33.7467 0 28.5 0H19Z" fill="#1E1E1E"/>
+                    <path d="M0 9.5C0 14.7467 4.25329 19 9.5 19H19V0H9.5C4.25329 0 0 4.25329 0 9.5Z" fill="#1E1E1E"/>
+                    <path d="M0 28.5C0 33.7467 4.25329 38 9.5 38H19V19H9.5C4.25329 19 0 23.2533 0 28.5Z" fill="#1E1E1E"/>
+                </svg>
+            </div>
+            <div class="nav-group">
+                <nav>
+                    <a href="#">Products</a>
+                    <a href="#">Solutions</a>
+                    <a href="#">Community</a>
+                    <a href="#">Resources</a>
+                    <a href="#">Pricing</a>
+                    <!-- Якорь ведет на футер -->
+                    <a href="#footer">Contact</a>
+                </nav>
+                <div class="auth-buttons">
+                    <button class="btn btn-outline">Sign in</button>
+                    <button class="btn btn-primary">Register</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Главный блок с формой -->
+        <main>
+            <section class="hero-section">
+                <h1 class="hero-title">Title</h1>
+                <p class="hero-subtitle">Subtitle</p>
+                <form class="contact-card">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="Value">
+                    </div>
+                    <div class="form-group">
+                        <label>Surname</label>
+                        <input type="text" placeholder="Value">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Value">
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Value"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Submit</button>
+                </form>
+            </section>
+
+            <!-- Блок отзывов -->
+            <section class="reviews-section">
+                <h2>Latest reviews</h2>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="stars">☆☆☆☆☆</div>
+                        <div class="review-title">Review title</div>
+                        <div class="review-body">Review body</div>
+                        <div class="reviewer">
+                            <div class="avatar"></div>
+                            <div class="reviewer-info">
+                                <span class="reviewer-name">Reviewer name</span>
+                                <span class="review-date">Date</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">☆☆☆☆☆</div>
+                        <div class="review-title">Review title</div>
+                        <div class="review-body">Review body</div>
+                        <div class="reviewer">
+                            <div class="avatar"></div>
+                            <div class="reviewer-info">
+                                <span class="reviewer-name">Reviewer name</span>
+                                <span class="review-date">Date</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">☆☆☆☆☆</div>
+                        <div class="review-title">Review title</div>
+                        <div class="review-body">Review body</div>
+                        <div class="reviewer">
+                            <div class="avatar"></div>
+                            <div class="reviewer-info">
+                                <span class="reviewer-name">Reviewer name</span>
+                                <span class="review-date">Date</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Подвал сайта с id="footer" -->
+        <footer id="footer">
+            <div class="footer-brand">
+                <div class="logo">
+                    <svg width="20" height="30" viewBox="0 0 38 57" fill="none">
+                        <path d="M19 28.5C19 23.2533 23.2533 19 28.5 19C33.7467 19 38 23.2533 38 28.5C38 33.7467 33.7467 38 28.5 38C23.2533 38 19 33.7467 19 28.5Z" fill="#1E1E1E"/>
+                        <path d="M0 47.5C0 42.2533 4.25329 38 9.5 38H19V47.5C19 52.7467 14.7467 57 9.5 57C4.25329 57 0 52.7467 0 47.5Z" fill="#1E1E1E"/>
+                        <path d="M19 0V19H28.5C33.7467 19 38 14.7467 38 9.5C38 4.25329 33.7467 0 28.5 0H19Z" fill="#1E1E1E"/>
+                        <path d="M0 9.5C0 14.7467 4.25329 19 9.5 19H19V0H9.5C4.25329 0 0 4.25329 0 9.5Z" fill="#1E1E1E"/>
+                        <path d="M0 28.5C0 33.7467 4.25329 38 9.5 38H19V19H9.5C4.25329 19 0 23.2533 0 28.5Z" fill="#1E1E1E"/>
+                    </svg>
+                </div>
+                <div class="socials">
+                    <span>𝕏</span>
+                    <span>◎</span>
+                    <span>▶</span>
+                    <span>in</span>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Use cases</h4>
+                <ul>
+                    <li><a href="#">UI design</a></li>
+                    <li><a href="#">UX design</a></li>
+                    <li><a href="#">Wireframing</a></li>
+                    <li><a href="#">Diagramming</a></li>
+                    <li><a href="#">Brainstorming</a></li>
+                    <li><a href="#">Online whiteboard</a></li>
+                    <li><a href="#">Team collaboration</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#">Design</a></li>
+                    <li><a href="#">Prototyping</a></li>
+                    <li><a href="#">Development features</a></li>
+                    <li><a href="#">Design systems</a></li>
+                    <li><a href="#">Collaboration features</a></li>
+                    <li><a href="#">Design process</a></li>
+                    <li><a href="#">FigJam</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Best practices</a></li>
+                    <li><a href="#">Colors</a></li>
+                    <li><a href="#">Color wheel</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Developers</a></li>
+                    <li><a href="#">Resource library</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
